@@ -1,0 +1,10 @@
+name: ara5008
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stop Motion Guide — Interactive stop motion guide with educational guidance, myths and truths and FAQs (ARA 5008, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5008:
+    main: src/main.cr
