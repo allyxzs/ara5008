@@ -1,0 +1,33 @@
+{
+ "n": 5008,
+ "name": "Stop Motion Guide",
+ "function": "Interactive stop motion guide with educational guidance, myths and truths and FAQs",
+ "palette": "#90e0a8",
+ "layout": "page",
+ "port": 50080,
+ "defaults": [
+  14.0,
+  3.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  10.5,
+  1.5,
+  10.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (stop-motion shots)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"38\" r=\"16\" fill=\"none\" stroke=\"#90e0a8\" stroke-width=\"6\"/><path d=\"M60 54 v24 M38 66 h44 M60 78 l-16 24 M60 78 l16 24 M28 30 l8 8 M92 30 l-8 8\" stroke=\"#90e0a8\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
